@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+        }
+        .welcome {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .logout {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #f44336;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .logout:hover {
+            background-color: #d32f2f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>داشبورد</h1>
+    </header>
+    <main>
+        <div class="welcome">
+            خوش آمدید، {{ username }}!
+        </div>
+        <a href="{{ url_for('logout') }}" class="logout">خروج</a>
+        <hr>
+        <h2>مدیریت کالاها</h2>
+        <p>اینجا می‌توانید کالاها و اطلاعات برنامه را مدیریت کنید.</p>
+        <!-- می‌توانید اینجا فرم اضافه کردن کالا یا لیست کالاها را قرار دهید -->
+    </main>
+</body>
+</html>
